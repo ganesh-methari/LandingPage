@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: rgb(77, 77, 77); */
+}
+
+.main-nav {
+    background-color: #fff;
+}
+
+.home-image-section {
+    width: 100%;
+    height: 100%;
+}
+
+.img-section-text {
+    background: url("All\ Images/Gallery Images/12.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.61);
+    font-size: 100px;
+    text-align: center;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    font-family: 'Courgette', cursive;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.747);
+}
+
+.contact-header {
+    color: rgb(29, 29, 29);
+    font-size: 25px;
+}
+
+
+/* Home Page Start */
+.contact-page {
+    width: 100%;
+    height: 100%;
+}
+
+.home-image-section {
+    margin-top: 69px;
+}
+
+
+
+/* Home Page End */
+
+
+
+/* Map Section Start */
+.map-section {
+
+    width: 100%;
+    margin: 0;
+}
+
+iframe {
+    width: 100%;
+
+}
+
+/* Map Section End */
+
+/* social-contact-list Start */
+.social-contact-list i {
+    color: black;
+}
+
+.social-contact-list a {
+    color: black;
+}
+
+/* social-contact-list Edn */
+
+
+/* SocialMedia Section Start  */
+
+.contact-social-media li {
+
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    padding: 10px 0;
+}
+
+.contact-social-media li i {
+    margin: 0;
+
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+.contact-social-media li a {
+    color: black;
+    font: 20px;
+}
+
+.footer-hr {
+    border-color: rgb(206, 205, 205);
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* SocialMedia Section End  */
+@media screen and (max-width:768px) {
+    .img-section-text {
+        font-size: 80px;
+    }
+}
+
+@media screen and (max-width:468px) {
+    .img-section-text {
+        font-size: 50px;
+    }
+}

@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Poppins:wght@200;300&family=Spirax&family=The+Nautigal:wght@400;700&display=swap');
+/* logo font */
+@import url('https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Poppins:wght@200;300&family=Spirax&display=swap');
+/* Navbar Link Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Poppins:wght@200;300&family=Spirax&family=The+Nautigal:wght@400;700&display=swap');
+/* main-text */
+@import url('https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap');
+/* Fashion Text */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Montserrat:wght@200&family=Moon+Dance&family=Poppins:wght@200;300&family=Spirax&family=The+Nautigal:wght@400;700&display=swap');
+
+/* our-work "p" text */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Montserrat:wght@200&family=Moon+Dance&family=Playfair+Display&family=Poppins:wght@200;300&family=Spirax&family=The+Nautigal:wght@400;700&display=swap');
+
+/* our-work "h5" text */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Elsie+Swash+Caps:wght@900&family=Marcellus+SC&family=Montserrat:wght@200&family=Moon+Dance&family=Playfair+Display&family=Poppins:wght@200;300&family=Spirax&family=The+Nautigal:wght@400;700&display=swap');
+
+/* working  */
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Josefin+Sans:wght@300&family=Lato:wght@300&display=swap');
+@import url("//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css");
+/* Icons  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --smallColor: #999999;
+    --sectionColor: rgb(20, 20, 20);
+    --sectionFontSize: 30px;
+    --paddingTop: 100px;
+    --paddingBottom: 100px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+
+}
+
+.section-heading {
+    font-size: var(--sectionFontSize);
+    color: var(--sectionColor);
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Cinzel Decorative', cursive;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+}
+
+.home-container {
+    height: 100vh;
+    background-image: url("All Images/Home\ Background/Home_Img.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-content: stretch;
+}
+
+
+.logo {
+    color: rgb(10, 10, 10);
+    font-size: 40px;
+    /* border: 1px solid #000; */
+    font-family: 'Elsie Swash Caps',
+        cursive;
+    font-family: 'Marcellus SC',
+        serif;
+    font-family: 'Poppins',
+        sans-serif;
+    font-family: 'Spirax',
+        cursive;
+    font-family: 'The Nautigal',
+        cursive;
+    text-decoration: none;
+    text-transform: capitalize;
+    text-shadow: 5px 3px 8px rgba(0, 0, 0, 0.205);
+    font-weight: bolder;
+    margin-left: 10px;
+}
+
+.logo:hover {
+    color: black;
+}
+
+i {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    margin-top: 10px;
+}
+
+#main-nav i {
+    color: rgb(58, 58, 58);
+    background-color: rgb(255, 255, 0.);
+    /*padding: 20px;
+    */
+    border-radius: 5px 10px;
+    -webkit-border-radius: 5px 10px;
+    -moz-border-radius: 5px 10px;
+    -ms-border-radius: 5px 10px;
+    -o-border-radius: 5px 10px;
+    font-size: 40px;
+}
+
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none;
+}
+
+.content-box {
+    /* height: 95%; */
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Tenor Sans', sans-serif;
+    color: rgb(17, 17, 17);
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    height: calc(100vh - 86px);
+    margin-top: 86px;
+}
+
+/* Navbar Start */
+
+
+
+#main-nav {
+    background-color: rgba(255, 255, 255, 0.055);
+    backdrop-filter: blur(7px);
+    padding: 0;
+}
+
+#main-link-bar li {
+    padding: 5px 10px;
+    margin: 0 10px;
+    margin-left: 10px;
+}
+
+#main-nav .active a {
+    color: black;
+    font-weight: bold;
+}
+
+#main-link-bar li a {
+    font-size: 18px;
+    position: relative;
+    color: rgb(71, 71, 71);
+}
+
+#main-link-bar a:hover {
+    color: rgb(0, 0, 0) !important;
+
+}
+
+#main-link-bar a::before {
+    height: 4px;
+    content: "";
+    position: absolute;
+    background-color: rgb(209, 27, 255);
+    -webkit-transition: 300ms;
+    transition: 300ms;
+    -moz-transition: 300ms;
+    -ms-transition: 300ms;
+    -o-transition: 300ms;
+    width: 0%;
+    bottom: 3px;
+}
+
+#main-link-bar a:hover::before {
+    width: 80%;
+}
+
+/* Navbar End */
+
+
+/* contain Box Start */
+.nail-fashion {
+    /* font-family: 'Cinzel Decorative', cursive;
+    font-family: 'Elsie Swash Caps', cursive;
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'The Nautigal', cursive; */
+    font-family: 'Neonderthaw', cursive;
+    font-size: 40px;
+}
+
+.main-text {
+    font-family: 'Elsie Swash Caps', cursive;
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 70px;
+}
+
+#cta-btn {
+    border: 1px solid #f52bdd;
+    color: #f52bdd;
+}
+
+#cta-btn:hover {
+    background-color: #f52bdd;
+    color: white;
+    outline: none;
+    text-decoration: none;
+    outline: none !important;
+}
+
+/* contain Box End */
+
+
+/* features-Card Start */
+#our-features-section {
+    padding-top: var(--paddingTop);
+    padding-bottom: var(--paddingBottom);
+}
+
+.features-card .card-img-top {
+    margin: 0 auto;
+    width: 80px;
+    height: 80px;
+    margin-top: 5px;
+}
+
+.features-card {
+    width: auto;
+    border: 1px solid rgb(238, 238, 238);
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin: 50px;
+    background-color: #ffe7fd;
+}
+
+.features-card .card-title {
+    text-align: center;
+}
+
+.features-card .card-text {
+    text-align: center;
+
+}
+
+/*features-Card Card End */
+/* our-work Star */
+#our-work-section {
+    padding-top: var(--paddingTop);
+    padding-bottom: var(--paddingBottom);
+}
+
+.our-work p {
+    font-family: 'Cinzel Decorative', cursive;
+    font-family: 'Elsie Swash Caps', cursive;
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(83, 83, 83);
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.our-work h5 {
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* our-work End */
+
+/*  Time Section Start Here*/
+.time-section {
+    height: 100%;
+    margin-bottom: 50px;
+    background-color: #c7e1f0;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.small-heading {
+    color: var(--smallColor);
+    font-size: 14px;
+}
+
+.big-heading {
+    color: rgb(32, 32, 32);
+    font-size: 50px;
+}
+
+.days {
+    font-size: 45px;
+}
+
+.td {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+
+hr {
+    width: 95%;
+    margin: 0 auto;
+    border: 0.2px solid rgb(190, 190, 190);
+}
+
+.span1,
+.span2,
+.big-heading {
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Cinzel Decorative', cursive;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'Playfair Display', serif;
+}
+
+.span1 {
+    width: 50%;
+    font-size: 30px;
+    color: rgb(59, 59, 59);
+
+}
+
+.span2 {
+    width: 50%;
+    text-align: right;
+}
+
+.span2 span {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/*  Time Section End Here*/
+
+
+/* our Products START Here */
+.our-products {
+    padding-top: var(--paddingBottom);
+    padding-bottom: var(--paddingBottom);
+}
+
+.item .card {
+    border: none;
+}
+
+.item h5 {
+    text-align: center;
+    font-family: 'Marcellus SC', serif;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Moon Dance', cursive;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Spirax', cursive;
+    font-family: 'The Nautigal', cursive;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* our Products END Here */
+
+
+/* social media  Section
+START Here */
+
+.social-media-section {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: var(--paddingTop);
+    padding-bottom: var(--paddingBottom);
+}
+
+.social-media-section .col-md-4 {
+
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.social-media-section i {
+    font-size: 40px;
+    transition: all 0.2s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+    padding: 20px 40px;
+    border: 1px solid rgb(226, 226, 226);
+    width: 100%;
+    color: black;
+}
+
+.facebook:hover {
+    color: rgb(10, 108, 255);
+}
+
+.twitter:hover {
+    color: #1d9bf0;
+}
+
+.youtube:hover {
+    color: red;
+}
+
+
+/* social media  Section
+END Here */
+
+/* footer content start Here */
+footer {
+    /* height: 100vh; */
+    background-color: rgb(19, 19, 19);
+}
+
+footer .container-fluid {
+    width: 90%;
+    margin: 0 auto;
+}
+
+footer .services,
+.contact,
+.address {
+    font-size: 20px;
+    text-align: center;
+    padding: 5px 0;
+    color: rgba(255, 255, 255, 0.377);
+    text-transform: uppercase;
+}
+
+.services-list {
+    list-style: none;
+}
+
+.services-content ul li {
+    color: rgb(226, 226, 226);
+    padding: 5px;
+
+    border-bottom: 0.5px solid rgba(53, 53, 53, 0.596);
+}
+
+.services-list a {
+    border: none;
+    color: rgb(238, 238, 238) !important;
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-content li {
+    color: rgb(226, 226, 226);
+    padding: 8px;
+}
+
+.contact-content i {
+    margin-right: 20px;
+}
+
+.contact-content a {
+    /* text-decoration: none;    */
+    color: rgb(209, 218, 252);
+}
+
+
+footer address {
+    font-style: italic;
+    text-align: justify;
+}
+
+footer .address-area {
+
+    padding: 0px;
+    color: rgb(226, 226, 226) !important;
+}
+
+.footer-hr {
+    border: 0.5px solid rgb(59, 59, 59);
+    width: 100%;
+    margin: 0 auto;
+    margin: bottom 5px;
+
+}
+
+.copyright-hr {
+    border: 0.5px solid rgb(59, 59, 59);
+    margin: 0 auto;
+    width: 80%;
+}
+
+.copyright-content {
+    padding: 10px;
+    color: rgb(172, 172, 172);
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* footer content END=== Here */
+
+
+
+@media screen and (max-width:768px) {
+    .main-text {
+        font-size: 55px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .home-page {
+        height: auto;
+    }
+
+    footer {
+        height: auto;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .main-text {
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    .nail-fashion {
+        font-size: 30px;
+    }
+}
